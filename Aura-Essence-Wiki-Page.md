@@ -22,13 +22,16 @@ If you do not have Django installed, do the following:
   
 Once you have these setup you can now do the following:  
 * Go to the repository of the application then select the "Clone or download option" and from the drop down, select "Download ZIP"  
-
+![](https://github.com/josefinafortin/ICS491_Summer2019_TeamJS/blob/master/assets/images/step1.png)
 * Once it is done downloading unzip it  
-* Next open up your terminal or command prompt and cd to the location of the unzipped repository folder
+* Next open up your terminal or command prompt and cd to the location of the unzipped repository folder  
+![](https://github.com/josefinafortin/ICS491_Summer2019_TeamJS/blob/master/assets/images/term1.png)
 * Once you have done that, type the following:  
 `python3 manage.py runserver`  
 * After doing this, you will be given a URL to go to, to access the application  
-Now you are ready to use the application  
+![](https://github.com/josefinafortin/ICS491_Summer2019_TeamJS/blob/master/assets/images/url.png)  
+
+Visit the URL and now you are ready to use the application  
   
 To stop using this application, simply go to your terminal and press: `CTRL C`  
   
