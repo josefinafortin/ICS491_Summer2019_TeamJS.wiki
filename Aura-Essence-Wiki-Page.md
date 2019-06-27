@@ -33,6 +33,9 @@ Once you have these setup you can now do the following:
 Visit the URL and now you are ready to use the application  
   
 To stop using this application, simply go to your terminal and press: `CTRL C`  
-  
+
+### Disclaimer
+This application was produced by students of UH Manoa for educational and general information purposes only. TeamJS assumes no responsibility or liability for errors for the use of the 'Aura Essence' application. TeamJS will not be liable for any damages that arise from using their product. TeamJS reserves the right to make additions or modifications to the contents of 'Aura Essence' at any given time without notice.
+
 ### License
 This application is available and free for use by anyone. However, this application is to not be modified nor redistributed.
