@@ -1,6 +1,10 @@
 # Home
 * Application Name: Aura Essence
 * Home page:  
+<p align="center">
+<img src="https://github.com/josefinafortin/ICS491_Summer2019_TeamJS/blob/master/assets/images/homepage.png" width="700">  
+</p>  
+
 * Aura Essence is an application that features light control with an RGB light device. Users have the ability to choose from a variety of light themes. Light themes such as fire, rain, and sunny. Users can as well coordinate their devices with a timer, to turn off the lights whenever they would like. The goal of this application is to give the user ambient feel and connection to nature by using light.
 # Contact Us
 * Josefina Fortin  
