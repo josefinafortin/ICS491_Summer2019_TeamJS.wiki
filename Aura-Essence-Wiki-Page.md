@@ -21,7 +21,9 @@ If you do not have Django installed, do the following:
 `pip instal Django==2.2.2`  
   
 Once you have these setup you can now do the following:  
-* Download the zip file of the repository, once it is done downloading unzip it  
+* Go to the repository of the application then select the "Clone or download option" and from the drop down, select "Download ZIP"  
+
+* Once it is done downloading unzip it  
 * Next open up your terminal or command prompt and cd to the location of the unzipped repository folder
 * Once you have done that, type the following:  
 `python3 manage.py runserver`  
