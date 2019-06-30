@@ -10,7 +10,7 @@
 * Josefina Fortin  
 Email: fortinj@hawaii.edu  
 * Sabine Strasburger  
-Email: 
+Email: sabines@hawaii.edu
 # User Guide
 To get started using this application, you will need to have the most current versions of Python and Django.  
 To check if you have the latest version of python do the following:  
