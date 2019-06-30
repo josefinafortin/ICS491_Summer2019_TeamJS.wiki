@@ -18,7 +18,7 @@ To check if you have the latest version of python do the following:
 If you do not have the latest version of python, do the following:  
 `brew install python`  
 If you do not have Django installed, do the following:  
-`pip instal Django==2.2.2`  
+`pip install Django==2.2.2`  
   
 Once you have these setup you can now do the following:  
 * Go to the repository of the application then select the "Clone or download option" and from the drop-down, select "Download ZIP"  
